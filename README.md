@@ -9,11 +9,11 @@
 
 | Role | What it meant in practice |
 | --- | --- |
-| 🖥️ Systems engineer | servers, storage, virtualization, keeping things running |
 | 💻 Developer | backend services, APIs, distributed systems |
 | 🏗️ Architect | system design, modular and microservice architectures |
 | ⚙️ DevOps engineer | CI/CD, containerization, building and running environments |
 | 👥 Lead | project coordination, mentoring, trainings, estimations |
+| 🖥️ Systems engineer | servers, storage, virtualization, keeping things running |
 
 ## 🧰 Toolbox
 
